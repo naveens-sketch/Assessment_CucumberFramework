@@ -26,11 +26,11 @@ mvn test -Dcucumber.filter.tags="@smoke or @regression"
 mvn test -Dcucumber.filter.tags="@regression and @employee"
 
 Run Specific Feature File
-bashmvn test -Dcucumber.features="src/test/resources/features/Login.feature"
+mvn test -Dcucumber.features="src/test/resources/features/Login.feature"
 
 Run with Different Browser
-bashmvn test -Dbrowser=firefox
+mvn test -Dbrowser=firefox
 
 
 Run in Headless Mode
-bashmvn test -Dheadless=true
+mvn test -Dheadless=true
